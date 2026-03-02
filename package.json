@@ -1,0 +1,24 @@
+{
+  "name": "boilerplate",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Boilerplate fullstack React + TypeScript + Docker",
+  "scripts": {
+    "dev": "docker compose up",
+    "dev:build": "docker compose up --build",
+    "dev:down": "docker compose down",
+    "dev:clean": "docker compose down -v",
+    "db:migrate": "docker compose run --rm backend npm run migrate",
+    "test": "docker compose run --rm frontend npm test && docker compose run --rm backend npm test",
+    "test:e2e": "cd frontend && npm run test:e2e",
+    "lint": "docker compose run --rm frontend npm run lint && docker compose run --rm backend npm run lint",
+    "format": "docker compose run --rm frontend npm run format && docker compose run --rm backend npm run format"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "@types/jest": "^30.0.0"
+  }
+}

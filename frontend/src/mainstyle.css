@@ -1,0 +1,12 @@
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", sans-serif;
+}
+
+:root {
+  --outside-bg-color: #020617;
+  --inside-bg-color: rgba(15, 23, 42, 0.9);
+  --hi-green: #335740;
+  --lo-blue: #30517A;
+  --grey-border: rgba(148, 163, 184, 0.35);
+  --greyed-out-text: #9ca3af;
+}
